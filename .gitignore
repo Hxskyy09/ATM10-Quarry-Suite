@@ -1,0 +1,15 @@
+# CC:Tweaked runtime data - NEVER commit
+atm10_quarry_control_state
+atm10_gps_host_config
+fleet_worker_state_v6_*
+fleet_base_config_*
+fleet_gps_config_*
+startup.lua
+startup_before_atm10_gps.lua
+*.tmp
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
