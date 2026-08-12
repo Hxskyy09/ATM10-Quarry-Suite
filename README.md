@@ -68,22 +68,6 @@ startup.lua
 
 Sie enthalten unter anderem Quarry-Zustände, Basiszuweisungen, Turtle-Fortschritt und GPS-Kalibrierung.
 
-## GitHub Repository anlegen
-
-Empfohlener Repository-Name:
-
-```text
-ATM10-Quarry-Suite
-```
-
-Repository-Adresse nach dem Upload:
-
-```text
-https://github.com/Hxskyy09/ATM10-Quarry-Suite
-```
-
-Für die oben verwendeten direkten `raw.githubusercontent.com`-Downloads muss das Repository öffentlich erreichbar sein. Bei einem privaten Repository benötigt CC:Tweaked eine GitHub-Authentifizierung; Tokens auf Minecraft-Computern sind aus Sicherheitsgründen nicht empfohlen.
-
 ## CC:Tweaked HTTP
 
 Falls `wget` oder `http.get` blockiert wird, muss HTTP in der CC:Tweaked-Serverkonfiguration aktiviert sein und GitHub/`raw.githubusercontent.com` erlaubt sein.
